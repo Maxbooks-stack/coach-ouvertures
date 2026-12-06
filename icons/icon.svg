@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+<radialGradient id="bg" cx="50%" cy="38%" r="75%"><stop offset="0" stop-color="#245a44"/><stop offset=".6" stop-color="#143829"/><stop offset="1" stop-color="#0a2019"/></radialGradient>
+<pattern id="chk" width="64" height="64" patternUnits="userSpaceOnUse"><rect width="32" height="32" fill="#fff"/><rect x="32" y="32" width="32" height="32" fill="#fff"/></pattern>
+<linearGradient id="brass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbe08f"/><stop offset=".45" stop-color="#e8b94c"/><stop offset="1" stop-color="#b9862a"/></linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c99630"/><stop offset="1" stop-color="#7c5513"/></linearGradient>
+<linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".45"/></filter>
+</defs>
+<rect width="512" height="512" fill="url(#bg)"/>
+<rect width="512" height="512" fill="url(#chk)" opacity=".035"/>
+<g filter="url(#sh)">
+<circle cx="256" cy="268" r="176" fill="#6e4b12"/>
+<circle cx="256" cy="256" r="176" fill="url(#rim)"/>
+<circle cx="256" cy="256" r="158" fill="url(#brass)"/>
+<circle cx="256" cy="256" r="146" fill="none" stroke="#a67a22" stroke-width="3" opacity=".7"/>
+</g>
+<g transform="translate(256 258) scale(2.72) translate(-47 -49)" fill="#2b1e06">
+<path d="M34 74 C28 66 33 58 44 53 C38 57 31 59.5 25 59.5 C21 59.5 18 58.5 17 56.5 L23.5 54.6 L16 52.4 C15 49 16.3 46 18.6 44 C24 34 32 24 42 18 C43 13 45 9 48.5 5.5 C51.5 9 53.3 12.5 53.6 16 C64 17.5 74 27 76.5 42 C78.3 54 76.5 66 72 74 Z"/>
+<rect x="26" y="73" width="50" height="8" rx="2.5"/>
+<rect x="20" y="82.5" width="62" height="9" rx="3"/>
+<circle cx="38.5" cy="30.5" r="3.1" fill="#e8b94c"/>
+<circle cx="20.6" cy="47.8" r="1.6" fill="#e8b94c"/>
+<path d="M58 21.5 C66.5 27 71 36 72 47 M52.5 28 C60 33.5 64 42 65 52 M48 38 C54 43 57 50.5 58 60" fill="none" stroke="#e8b94c" stroke-width="2.3" stroke-linecap="round" opacity=".85"/>
+</g>
+<path d="M140 190 C170 120 342 120 372 190 C330 160 182 160 140 190 Z" fill="url(#gloss)" opacity=".55"/>
+</svg>
